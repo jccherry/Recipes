@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+
+# Generated data
+backend/data/*.db
+backend/app/static/pdf_pages/
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

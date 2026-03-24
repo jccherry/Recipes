@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-cream: #FFF8F0;
+  --color-brown: #3D2B1F;
+  --color-terracotta: #C4784A;
+  --color-terracotta-light: #D08A5C;
+  --color-warm-gray: #8B7D75;
+  --color-border: #E8DDD4;
+
+  --handwritten-font: 'Caveat', cursive;
+  --handwritten-color: #2B4C7E;
+  --handwritten-size: 1.15em;
+  --handwritten-bg: rgba(43, 76, 126, 0.04);
+  --handwritten-border: rgba(43, 76, 126, 0.2);
+  --handwritten-rotate: -0.5deg;
+}
+
+body {
+  font-family: 'Lora', Georgia, serif;
+  color: var(--color-brown);
+  background-color: var(--color-cream);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+a {
+  color: var(--color-terracotta);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-terracotta-light);
+}
+
+.handwritten-note {
+  font-family: var(--handwritten-font);
+  color: var(--handwritten-color);
+  font-size: var(--handwritten-size);
+  background: var(--handwritten-bg);
+  border-bottom: 1px dashed var(--handwritten-border);
+  padding: 0 0.2em;
+  transform: rotate(var(--handwritten-rotate));
+  display: inline-block;
+}
+
+mark {
+  background: rgba(196, 120, 74, 0.2);
+  color: inherit;
+  padding: 0 2px;
+  border-radius: 2px;
+}

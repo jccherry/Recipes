@@ -1,0 +1,13 @@
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+    color: black;
+  }
+  .handwritten-note {
+    border-bottom: 1px dashed #666;
+    font-style: italic;
+  }
+}
